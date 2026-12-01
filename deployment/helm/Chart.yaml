@@ -1,9 +1,9 @@
 apiVersion: v2
 name: openads-demo-service
-version: 2.0.0
-appVersion: 2.0.0
+version: 2.0.1
+appVersion: 2.0.1
 description: Demo repository for an OpenADS module
 dependencies:
   - repository: oci://ghcr.io/openads-project/openads-helm
     name: openadservice
-    version: 1.2.0
+    version: 1.3.0
